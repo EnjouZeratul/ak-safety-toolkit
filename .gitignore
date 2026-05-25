@@ -1,0 +1,23 @@
+# Redundant/legacy scripts
+冗余/
+AK-SafeSwitch.bat
+safe.bat
+一键安全.bat
+test-disable.bat
+test-disable.ps1
+install-autodisable.bat
+
+# Monitor temp files
+install-monitor-temp/
+ak-monitor/
+install-watch-log.txt
+
+# Screenshots and images
+*.png
+
+# Agent context (internal)
+AGENT-CONTEXT.md
+
+# OS files
+Thumbs.db
+desktop.ini
